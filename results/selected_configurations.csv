@@ -1,0 +1,5 @@
+Model Family,Configuration,Threshold,Validation F1
+Logistic Regression,Logistic Regression,0.25,0.42857142857142855
+Random Forest,Random Forest,0.25,0.7142857142857143
+Neural Network,"Neural Network (64, 32, 16)",0.5499999999999999,0.7068965517241379
+Dummy Classifier,Dummy Classifier,0.5,0.0
